@@ -12616,6 +12616,58 @@
         "id": "18a1"
       },
       {
+        "name": "Ice Lake-D PCH PCIe Cluster 2 Root Port 11",
+        "id": "18a2"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 0 Root Port 0",
+        "id": "18a4"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 0 Root Port 1",
+        "id": "18a5"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 0 Root Port 2",
+        "id": "18a6"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 0 Root Port 3",
+        "id": "18a7"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 1 Root Port 4",
+        "id": "18a8"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 1 Root Port 5",
+        "id": "18a9"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 1 Root Port 6",
+        "id": "18aa"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 1 Root Port 7",
+        "id": "18ab"
+      },
+      {
+        "name": "Ice Lake-D Host SMBus Controller",
+        "id": "18ac"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 2 Root Port 8",
+        "id": "18ad"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 2 Root Port 9",
+        "id": "18ae"
+      },
+      {
+        "name": "Ice Lake-D PCH PCIe Cluster 2 Root Port 10",
+        "id": "18af"
+      },
+      {
         "name": "Atom Processor P5xxx Series SATA Controller",
         "id": "18b3"
       },
@@ -12628,8 +12680,36 @@
         "id": "18d3"
       },
       {
+        "name": "Ice Lake-D MEI Controller",
+        "id": "18d4"
+      },
+      {
         "name": "Atom Processor P5xxx Series MEI Controller",
         "id": "18d6"
+      },
+      {
+        "name": "Ice Lake-D HSUART",
+        "id": "18d8"
+      },
+      {
+        "name": "Ice Lake-D Virtual Root Port for Intel QAT",
+        "id": "18da"
+      },
+      {
+        "name": "Ice Lake-D eMMC Controller",
+        "id": "18db"
+      },
+      {
+        "name": "Ice Lake-D LPC/eSPI Controller",
+        "id": "18dc"
+      },
+      {
+        "name": "Ice Lake-D PCH Bridge Control",
+        "id": "18dd"
+      },
+      {
+        "name": "Ice Lake-D PMC",
+        "id": "18de"
       },
       {
         "name": "Atom Processor P5xxx Series SMBus Controller",
@@ -12650,6 +12730,10 @@
       {
         "name": "200xx Series QAT Virtual Function",
         "id": "18ef"
+      },
+      {
+        "name": "Ice Lake-D SATA Controller",
+        "id": "18f2"
       },
       {
         "name": "Atom Processor P5xxx Series SATA Controller",
@@ -18670,6 +18754,10 @@
       {
         "name": "Ice Lake PCU Registers",
         "id": "345e"
+      },
+      {
+        "name": "Ice Lake PCU Registers",
+        "id": "345f"
       },
       {
         "name": "Ice Lake PCI Express Root Port A",
