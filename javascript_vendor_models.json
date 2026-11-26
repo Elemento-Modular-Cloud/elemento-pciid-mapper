@@ -14484,12 +14484,20 @@
         "id": "208e"
       },
       {
-        "name": "Larrabee",
+        "name": "Larrabee E0",
         "id": "2240"
       },
       {
-        "name": "Larrabee",
+        "name": "Larrabee E1",
         "id": "2241"
+      },
+      {
+        "name": "Larrabee Ec",
+        "id": "2242"
+      },
+      {
+        "name": "Larrabee E3",
+        "id": "2243"
       },
       {
         "name": "Knights Ferry coprocessor",
