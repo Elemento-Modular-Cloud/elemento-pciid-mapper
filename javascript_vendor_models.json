@@ -36080,6 +36080,10 @@
         "id": "a2df"
       },
       {
+        "name": "BF5 Family integrated network controller [BlueField-5 integrated network controller]",
+        "id": "a2e2"
+      },
+      {
         "name": "ArcusE",
         "id": "b200"
       },
@@ -36126,6 +36130,10 @@
       {
         "name": "BF4 Family Management Interface [BlueField-4 SoC Management Interface]",
         "id": "c2d6"
+      },
+      {
+        "name": "BF5 Family Management Interface [BlueField-5 SoC Management Interface]",
+        "id": "c2d7"
       },
       {
         "name": "MT51136",

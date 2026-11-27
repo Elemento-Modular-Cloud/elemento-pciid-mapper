@@ -10768,6 +10768,10 @@
    "a2df"
   ],
   [
+   "BF5 Family integrated network controller [BlueField-5 integrated network controller]",
+   "a2e2"
+  ],
+  [
    "BlueField DPU Family Auxiliary Communication Channel [BlueField Family]",
    "c2d1"
   ],
@@ -10790,6 +10794,10 @@
   [
    "BF4 Family Management Interface [BlueField-4 SoC Management Interface]",
    "c2d6"
+  ],
+  [
+   "BF5 Family Management Interface [BlueField-5 SoC Management Interface]",
+   "c2d7"
   ],
   [
    "ConnectX-4 CAPI Function",
