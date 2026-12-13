@@ -5574,6 +5574,10 @@
    "2c3a"
   ],
   [
+   "GB203GL [GB203 980]",
+   "2c3b"
+  ],
+  [
    "GB203M / GN22-X11 [GeForce RTX 5090 Max-Q / Mobile]",
    "2c58"
   ],
@@ -5700,6 +5704,14 @@
   [
    "GR100 [VR NVL72 / NVL4]",
    "3041"
+  ],
+  [
+   "GR100 [VR NVL72 ES]",
+   "307e"
+  ],
+  [
+   "GR100 [VR NVL TS2B]",
+   "307f"
   ],
   [
    "GB110 [B300 SXM6 AC]",
