@@ -6888,108 +6888,12 @@
    "7e02"
   ],
   [
-   "Meteor Lake-P SMBus Controller",
-   "7e22"
-  ],
-  [
-   "Meteor Lake-P SPI Controller",
-   "7e23"
-  ],
-  [
-   "Meteor Lake-P Trace Hub",
-   "7e24"
-  ],
-  [
-   "Meteor Lake-P Serial IO UART Controller #0",
-   "7e25"
-  ],
-  [
-   "Meteor Lake-P Serial IO UART Controller #1",
-   "7e26"
-  ],
-  [
-   "Meteor Lake-P Serial IO SPI Controller #0",
-   "7e27"
-  ],
-  [
    "Meteor Lake-P HD Audio Controller",
    "7e28"
   ],
   [
-   "Meteor Lake-P Serial IO SPI Controller #1",
-   "7e30"
-  ],
-  [
-   "Meteor Lake-H/U PCIe Root Port #8",
-   "7e3f"
-  ],
-  [
    "Meteor Lake PCH CNVi WiFi",
    "7e40"
-  ],
-  [
-   "Meteor Lake-P Integrated Sensor Hub",
-   "7e45"
-  ],
-  [
-   "Meteor Lake-P Serial IO SPI Controller #2",
-   "7e46"
-  ],
-  [
-   "Meteor Lake-P Gaussian & Neural-Network Accelerator",
-   "7e4c"
-  ],
-  [
-   "Meteor Lake-H/U PCIe Root Port #9",
-   "7e4d"
-  ],
-  [
-   "Meteor Lake-P Serial IO I2C Controller #4",
-   "7e50"
-  ],
-  [
-   "Meteor Lake-P Serial IO I2C Controller #5",
-   "7e51"
-  ],
-  [
-   "Meteor Lake-P Serial IO UART Controller #2",
-   "7e52"
-  ],
-  [
-   "Meteor Lake-P CSME HECI #1",
-   "7e70"
-  ],
-  [
-   "Meteor Lake-P Keyboard and Text (KT) Redirection",
-   "7e73"
-  ],
-  [
-   "Meteor Lake-P Serial IO I2C Controller #0",
-   "7e78"
-  ],
-  [
-   "Meteor Lake-P Serial IO I2C Controller #1",
-   "7e79"
-  ],
-  [
-   "Meteor Lake-P Serial IO I2C Controller #2",
-   "7e7a"
-  ],
-  [
-   "Meteor Lake-P Serial IO I2C Controller #3",
-   "7e7b"
-  ],
-  [
-   "Meteor Lake-P USB 3.2 Gen 2x1 xHCI Host Controller",
-   "7e7d"
-  ],
-  [
-   "Meteor Lake-P USB Device Controller",
-   "7e7e"
-  ],
-  [
-   "Meteor Lake-H/U Shared SRAM",
-   "7e7f"
   ],
   [
    "US15W/US15X SCH [Poulsbo] Graphics Controller",
@@ -7140,20 +7044,12 @@
    "a012"
   ],
   [
-   "Raptor Lake PCI Express 5.0 Graphics Port (PEG010)",
-   "a70d"
-  ],
-  [
    "Raptor Lake-P [UHD Graphics]",
    "a720"
   ],
   [
    "Raptor Lake-P [UHD Graphics]",
    "a721"
-  ],
-  [
-   "Raptor Lake PCI Express 4.0 Graphics Port",
-   "a74d"
   ],
   [
    "Raptor Lake-S GT1 [UHD Graphics 770]",
