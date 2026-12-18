@@ -12756,7 +12756,7 @@
         "id": "1900"
       },
       {
-        "name": "6th-10th Gen Core Processor PCIe Controller (x16)",
+        "name": "6th-10th Gen Core Processor PCIe Root Port",
         "id": "1901"
       },
       {
@@ -12772,7 +12772,7 @@
         "id": "1904"
       },
       {
-        "name": "Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor PCIe Controller (x8)",
+        "name": "Xeon E3-1200 v5/E3-1500 v5 / 6th/8th/9th Gen Core Processor PCIe Root Port",
         "id": "1905"
       },
       {
@@ -12784,7 +12784,7 @@
         "id": "1908"
       },
       {
-        "name": "Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor PCIe Controller (x4)",
+        "name": "Xeon E3-1200 v5/E3-1500 v5 / 6th/8th/9th Gen Core Processor PCIe Root Port",
         "id": "1909"
       },
       {
@@ -12804,7 +12804,7 @@
         "id": "1910"
       },
       {
-        "name": "Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model",
+        "name": "Xeon E3-1200 v5/v6/E3-1500 v5 / 6th-9th Gen Core Processor GNA",
         "id": "1911"
       },
       {
@@ -20364,27 +20364,39 @@
         "id": "3cf6"
       },
       {
-        "name": "8th Gen Core 4-core Processor Host Bridge/DRAM Registers [Coffee Lake H]",
+        "name": "8th/9th Gen Core Processor 2 Cores Host Bridge/DRAM Controller",
+        "id": "3e0f"
+      },
+      {
+        "name": "8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller",
         "id": "3e10"
       },
       {
-        "name": "8th Gen Core 4-core Workstation Processor Host Bridge/DRAM Registers [Coffee Lake S]",
+        "name": "8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller",
         "id": "3e18"
       },
       {
-        "name": "8th Gen Core 4-core Desktop Processor Host Bridge/DRAM Registers [Coffee Lake S]",
+        "name": "8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller",
         "id": "3e1f"
       },
       {
-        "name": "i9 Core / Xeon E 2200M Coffee Lake Host Bridge / DRAM Registers",
+        "name": "8th/9th Gen Core / Xeon E 2200M 8 Cores Host Bridge/DRAM Controller",
         "id": "3e20"
       },
       {
-        "name": "8th/9th Gen Core 8-core Desktop Processor Host Bridge/DRAM Registers [Coffee Lake S]",
+        "name": "8th/9th Gen Core Processor 8 Cores Host Bridge/DRAM Controller",
         "id": "3e30"
       },
       {
-        "name": "8th/9th Gen Core Processor Host Bridge/DRAM Registers [Coffee Lake]",
+        "name": "8th/9th Gen Core Processor 8 Cores Host Bridge/DRAM Controller",
+        "id": "3e31"
+      },
+      {
+        "name": "8th/9th Gen Core Processor 8 Cores Host Bridge/DRAM Controller",
+        "id": "3e32"
+      },
+      {
+        "name": "8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller",
         "id": "3e33"
       },
       {
@@ -20472,23 +20484,27 @@
         "id": "3ea9"
       },
       {
-        "name": "8th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller",
         "id": "3ec2"
       },
       {
-        "name": "8th/9th Gen Core Processor Host Bridge / DRAM Registers",
+        "name": "8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller",
         "id": "3ec4"
       },
       {
-        "name": "8th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller",
         "id": "3ec6"
       },
       {
-        "name": "8th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller",
         "id": "3eca"
       },
       {
-        "name": "8th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "8th Gen Core Processor 2 Cores Host Bridge/DRAM Controller",
+        "id": "3ecc"
+      },
+      {
+        "name": "8th Gen Core Processor 4 Cores Host Bridge/DRAM Controller",
         "id": "3ed0"
       },
       {
@@ -22512,183 +22528,211 @@
         "id": "549f"
       },
       {
-        "name": "Alder Lake-N P2SB Bridge",
+        "name": "N-Series Processor Chipset On-Package P2SB",
         "id": "54a0"
       },
       {
-        "name": "Alder Lake-N Power Management Controller (PMC)",
+        "name": "N-Series Processor Chipset On-Package PMC",
         "id": "54a1"
       },
       {
-        "name": "Alder Lake-N SMBus",
+        "name": "N-Series Processor Chipset On-Package SMBus",
         "id": "54a3"
       },
       {
-        "name": "Alder Lake-N SPI (flash) Controller",
+        "name": "N-Series Processor Chipset On-Package SPI (flash)",
         "id": "54a4"
       },
       {
-        "name": "Alder Lake-N Intel Trace Hub",
+        "name": "N-Series Processor Chipset On-Package Trace Hub",
         "id": "54a6"
       },
       {
-        "name": "Alder Lake-N Serial IO UART Host Controller",
+        "name": "N-Series Processor Chipset On-Package UART #0",
         "id": "54a8"
       },
       {
-        "name": "Alder Lake-N UART Controller",
+        "name": "N-Series Processor Chipset On-Package UART #1",
         "id": "54a9"
       },
       {
-        "name": "Alder Lake-N Generic SPI (GSPI) Controller #0",
+        "name": "N-Series Processor Chipset On-Package GSPI #0",
         "id": "54aa"
       },
       {
-        "name": "Alder Lake-N Generic SPI (GSPI) Controller #1",
+        "name": "N-Series Processor Chipset On-Package GSPI #1",
         "id": "54ab"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #9",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #9",
         "id": "54b0"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #10",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #10",
         "id": "54b1"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #11",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #11",
         "id": "54b2"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #12",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #12",
         "id": "54b3"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #1",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #1",
         "id": "54b8"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #2",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #2",
         "id": "54b9"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #3",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #3",
         "id": "54ba"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #4",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #4",
         "id": "54bb"
       },
       {
-        "name": "Alder Lake-N PCI Express Root Port #7",
+        "name": "N-Series Processor Chipset On-Package PCIe Root Port #7",
         "id": "54be"
       },
       {
-        "name": "Alder Lake-N eMMC Controller",
+        "name": "N-Series Processor Chipset On-Package eMMC",
         "id": "54c4"
       },
       {
-        "name": "Alder Lake-N I2C Controller #4",
+        "name": "N-Series Processor Chipset On-Package I2C #4",
         "id": "54c5"
       },
       {
-        "name": "Alder Lake-N I2C Controller #5",
+        "name": "N-Series Processor Chipset On-Package I2C #5",
         "id": "54c6"
       },
       {
-        "name": "Alder Lake-N UART Controller #2",
+        "name": "N-Series Processor Chipset On-Package UART #2",
         "id": "54c7"
       },
       {
-        "name": "Alder Lake-N PCH High Definition Audio Controller",
+        "name": "N-Series Processor Chipset On-Package HD Audio",
         "id": "54c8"
       },
       {
-        "name": "Alder Lake-N Touch Host Controller #0 (THC #0)",
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54c9"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54ca"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54cb"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54cc"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54cd"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54ce"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package HD Audio",
+        "id": "54cf"
+      },
+      {
+        "name": "N-Series Processor Chipset On-Package THC #0",
         "id": "54d0"
       },
       {
-        "name": "Alder Lake-N Touch Host Controller #1 (THC #1)",
+        "name": "N-Series Processor Chipset On-Package THC #1",
         "id": "54d1"
       },
       {
-        "name": "Alder Lake-N SATA AHCI Controller",
+        "name": "N-Series Processor Chipset On-Package SATA (AHCI)",
         "id": "54d3"
       },
       {
-        "name": "Alder Lake-N UART Controller #3",
+        "name": "N-Series Processor Chipset On-Package UART #3",
         "id": "54da"
       },
       {
-        "name": "Alder Lake-N PCH HECI Controller",
+        "name": "N-Series Processor Chipset On-Package CSE HECI #1",
         "id": "54e0"
       },
       {
-        "name": "Alder Lake-N PCH HECI Controller",
+        "name": "N-Series Processor Chipset On-Package CSE HECI #2",
         "id": "54e1"
       },
       {
-        "name": "Alder Lake-N PCH HECI Controller",
+        "name": "N-Series Processor Chipset On-Package CSE HECI #3",
         "id": "54e4"
       },
       {
-        "name": "Alder Lake-N PCH HECI Controller",
+        "name": "N-Series Processor Chipset On-Package CSE HECI #4",
         "id": "54e5"
       },
       {
-        "name": "Alder Lake-N PCH I2C Controller",
+        "name": "N-Series Processor Chipset On-Package I2C #0",
         "id": "54e8"
       },
       {
-        "name": "Alder Lake-N PCH I2C Controller",
+        "name": "N-Series Processor Chipset On-Package I2C #1",
         "id": "54e9"
       },
       {
-        "name": "Alder Lake-N PCH I2C Controller",
+        "name": "N-Series Processor Chipset On-Package I2C #2",
         "id": "54ea"
       },
       {
-        "name": "Alder Lake-N PCH I2C Controller",
+        "name": "N-Series Processor Chipset On-Package I2C #3",
         "id": "54eb"
       },
       {
-        "name": "Alder Lake-N PCH USB 3.2 Gen 2x1 (10 Gb/s) xHCI Host Controller",
+        "name": "N-Series Processor Chipset On-Package USB (10 Gb/s) xHCI",
         "id": "54ed"
       },
       {
-        "name": "Alder Lake-N USB 3.2 Gen 1x1 (5 Gb/s) Device Controller (xDCI)",
+        "name": "N-Series Processor Chipset On-Package USB (5 Gb/s) xDCI",
         "id": "54ee"
       },
       {
-        "name": "Alder Lake-N PCH Shared SRAM",
+        "name": "N-Series Processor Chipset On-Package Shared SRAM",
         "id": "54ef"
       },
       {
-        "name": "Alder Lake-N PCH CNVi WiFi",
+        "name": "N-Series Processor Chipset On-Package CNVi Wi-Fi",
         "id": "54f0"
       },
       {
-        "name": "Alder Lake-N PCH CNVi WiFi",
+        "name": "N-Series Processor Chipset On-Package CNVi Wi-Fi",
         "id": "54f1"
       },
       {
-        "name": "Alder Lake-N PCH CNVi WiFi",
+        "name": "N-Series Processor Chipset On-Package CNVi Wi-Fi",
         "id": "54f2"
       },
       {
-        "name": "Alder Lake-N PCH CNVi WiFi",
+        "name": "N-Series Processor Chipset On-Package CNVi Wi-Fi",
         "id": "54f3"
       },
       {
-        "name": "Alder Lake-N Generic SPI (GSPI) Controller #2",
+        "name": "N-Series Processor Chipset On-Package GSPI #2",
         "id": "54fb"
       },
       {
-        "name": "Alder Lake-N Integrated Sensor Hub",
+        "name": "N-Series Processor Chipset On-Package ISH",
         "id": "54fc"
       },
       {
-        "name": "Alder Lake-N UFS Controller",
+        "name": "N-Series Processor Chipset On-Package UFS",
         "id": "54ff"
       },
       {
@@ -30188,32 +30232,36 @@
         "id": "ae7f"
       },
       {
-        "name": "Core Ultra Processors (Series 3) PTL-404",
+        "name": "Core Ultra Processors (Series 3) 404 Host Bridge/DRAM Controller",
         "id": "b000"
       },
       {
-        "name": "Core Ultra Processors (Series 3) PTL-H12Xe",
+        "name": "Core Ultra Processors (Series 3) 12Xe Host Bridge/DRAM Controller",
         "id": "b001"
       },
       {
-        "name": "Core Ultra Processors (Series 3) PTL-H484",
+        "name": "Core Ultra Processors (Series 3) H484 Host Bridge/DRAM Controller",
         "id": "b002"
       },
       {
-        "name": "Core Ultra Processors (Series 3) PTL-204",
+        "name": "Core Ultra Processors (Series 3) 204 Host Bridge/DRAM Controller",
         "id": "b003"
       },
       {
-        "name": "Core Ultra Processors (Series 3) PTL-H444",
+        "name": "Core Ultra Processors (Series 3) H444 Host Bridge/DRAM Controller",
         "id": "b004"
       },
       {
-        "name": "Core Ultra Processors (Series 3) PTL-H444",
+        "name": "Core Ultra Processors (Series 3) H444 Host Bridge/DRAM Controller",
         "id": "b005"
       },
       {
         "name": "Core Ultra Processors (Series 3) DTT",
         "id": "b01d"
+      },
+      {
+        "name": "Arc G3 Processor H284 Host Bridge/DRAM Controller",
+        "id": "b022"
       },
       {
         "name": "Core Ultra Processors (Series 3) IAA",
@@ -30624,6 +30672,10 @@
         "id": "d37f"
       },
       {
+        "name": "Core Ultra Processors (Series 4) Direct eSPI Controller",
+        "id": "d401"
+      },
+      {
         "name": "Core Ultra Processors (Series 4) SPI (flash) Controller",
         "id": "d423"
       },
@@ -30648,8 +30700,32 @@
         "id": "d460"
       },
       {
+        "name": "Core Ultra Processors (Series 4) PCI Express Root Port #1",
+        "id": "d461"
+      },
+      {
         "name": "Core Ultra Processors (Series 4) PSE HECI #1",
         "id": "d462"
+      },
+      {
+        "name": "Core Ultra Processors (Series 4) PCI Express Root Port #2",
+        "id": "d465"
+      },
+      {
+        "name": "Core Ultra Processors (Series 4) PCI Express Root Port #3",
+        "id": "d467"
+      },
+      {
+        "name": "Core Ultra Processors (Series 4) PCI Express Root Port #4",
+        "id": "d468"
+      },
+      {
+        "name": "Core Ultra Processors (Series 4) PCI Express Root Port #5",
+        "id": "d469"
+      },
+      {
+        "name": "Core Ultra Processors (Series 4) PCI Express Root Port #6",
+        "id": "d46a"
       },
       {
         "name": "Core Ultra Processors (Series 4) ESE++ HECI #1",
@@ -30880,11 +30956,11 @@
         "id": "e330"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Type-C Subsystem xHCI",
+        "name": "Core Ultra Processors (Series 3) USB-C xHCI",
         "id": "e331"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Type-C Subsystem xDCI",
+        "name": "Core Ultra Processors (Series 3) USB-C xDCI",
         "id": "e332"
       },
       {
@@ -30896,7 +30972,7 @@
         "id": "e334"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #24",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #24",
         "id": "e337"
       },
       {
@@ -30984,11 +31060,11 @@
         "id": "e34d"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #21",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #21",
         "id": "e34e"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #22",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #22",
         "id": "e34f"
       },
       {
@@ -31020,7 +31096,7 @@
         "id": "e35f"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #23",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #23",
         "id": "e360"
       },
       {
@@ -31084,11 +31160,11 @@
         "id": "e371"
       },
       {
-        "name": "Core Ultra Processors (Series 3) CSME IDE Redirection (IDE-R)",
+        "name": "Core Ultra Processors (Series 3) CSME IDE-R",
         "id": "e372"
       },
       {
-        "name": "Core Ultra Processors (Series 3) CSME Keyboard and Text (KT) Redirection",
+        "name": "Core Ultra Processors (Series 3) CSME KT-R",
         "id": "e373"
       },
       {
@@ -31124,11 +31200,11 @@
         "id": "e37c"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Standalone xHCI Controller",
+        "name": "Core Ultra Processors (Series 3) USB xHCI",
         "id": "e37d"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Standalone USB Device Controller",
+        "name": "Core Ultra Processors (Series 3) USB xDCI",
         "id": "e37e"
       },
       {
@@ -31216,11 +31292,11 @@
         "id": "e430"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Type-C Subsystem xHCI",
+        "name": "Core Ultra Processors (Series 3) USB-C xHCI",
         "id": "e431"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Type-C Subsystem xDCI",
+        "name": "Core Ultra Processors (Series 3) USB-C xDCI",
         "id": "e432"
       },
       {
@@ -31232,7 +31308,7 @@
         "id": "e434"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #24",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #24",
         "id": "e437"
       },
       {
@@ -31320,11 +31396,11 @@
         "id": "e44d"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #21",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #21",
         "id": "e44e"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #22",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #22",
         "id": "e44f"
       },
       {
@@ -31356,7 +31432,7 @@
         "id": "e45f"
       },
       {
-        "name": "Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #23",
+        "name": "Core Ultra Processors (Series 3) USB-C PCIe Root Port #23",
         "id": "e460"
       },
       {
@@ -31388,11 +31464,11 @@
         "id": "e471"
       },
       {
-        "name": "Core Ultra Processors (Series 3) CSME IDE Redirection (IDE-R)",
+        "name": "Core Ultra Processors (Series 3) CSME IDE-R",
         "id": "e472"
       },
       {
-        "name": "Core Ultra Processors (Series 3) CSME Keyboard and Text (KT) Redirection",
+        "name": "Core Ultra Processors (Series 3) CSME KT-R",
         "id": "e473"
       },
       {
@@ -31428,11 +31504,11 @@
         "id": "e47c"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Standalone xHCI Controller",
+        "name": "Core Ultra Processors (Series 3) USB xHCI",
         "id": "e47d"
       },
       {
-        "name": "Core Ultra Processors (Series 3) Standalone USB Device Controller",
+        "name": "Core Ultra Processors (Series 3) USB xDCI",
         "id": "e47e"
       },
       {
@@ -31462,6 +31538,30 @@
       {
         "name": "SSD 665p Series [Neptune Harbor Refresh]",
         "id": "faf0"
+      },
+      {
+        "name": "Core Processor (Series 3) 6C Host Bridge/DRAM Controller",
+        "id": "fd00"
+      },
+      {
+        "name": "Core Processor (Series 3) 5C Host Bridge/DRAM Controller",
+        "id": "fd03"
+      },
+      {
+        "name": "Core Processor (Series 3) DTT",
+        "id": "fd1d"
+      },
+      {
+        "name": "Core Processor (Series 3) IAA",
+        "id": "fd2d"
+      },
+      {
+        "name": "Core Processor (Series 3) NPU",
+        "id": "fd3e"
+      },
+      {
+        "name": "Core Processor (Series 3) PMT",
+        "id": "fd7d"
       },
       {
         "name": "Wildcat Lake [Intel Graphics]",
